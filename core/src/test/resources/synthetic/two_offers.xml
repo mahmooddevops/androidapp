@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes' ?>
+<!-- SYNTHETIC fixture written by hand to exercise the generic adapter.
+     It is NOT a real inDrive or Jeeny screen. Replace with real dumps under fixtures/<app>/. -->
+<hierarchy rotation="0">
+  <node class="android.widget.FrameLayout" resource-id="" text="" content-desc="" clickable="false" bounds="[0,0][1080,2400]">
+    <node class="android.widget.TextView" resource-id="x:id/title" text="Nearby requests" content-desc="" clickable="false" bounds="[0,0][1080,100]" />
+    <node class="android.view.ViewGroup" resource-id="x:id/card" text="" content-desc="" clickable="false" bounds="[0,100][1080,700]">
+      <node class="android.widget.TextView" resource-id="" text="Rs 650" content-desc="" clickable="false" bounds="[0,100][500,200]" />
+      <node class="android.widget.TextView" resource-id="" text="4.9 ★" content-desc="" clickable="false" bounds="[500,100][1080,200]" />
+      <node class="android.widget.TextView" resource-id="" text="800 m" content-desc="" clickable="false" bounds="[0,200][500,300]" />
+      <node class="android.widget.TextView" resource-id="" text="Gulberg III" content-desc="" clickable="false" bounds="[0,300][500,400]" />
+      <node class="android.widget.TextView" resource-id="" text="6.4 km" content-desc="" clickable="false" bounds="[0,400][500,500]" />
+      <node class="android.widget.TextView" resource-id="" text="DHA Phase 5" content-desc="" clickable="false" bounds="[0,500][500,600]" />
+      <node class="android.widget.Button" resource-id="x:id/btn" text="Accept" content-desc="" clickable="true" bounds="[0,600][1080,700]" />
+    </node>
+    <node class="android.view.ViewGroup" resource-id="x:id/card" text="" content-desc="" clickable="false" bounds="[0,700][1080,1300]">
+      <node class="android.widget.TextView" resource-id="" text="PKR 180" content-desc="" clickable="false" bounds="[0,700][500,800]" />
+      <node class="android.widget.TextView" resource-id="" text="3.2 km" content-desc="" clickable="false" bounds="[0,800][500,900]" />
+      <node class="android.widget.TextView" resource-id="" text="Saddar" content-desc="" clickable="false" bounds="[0,900][500,1000]" />
+      <node class="android.widget.TextView" resource-id="" text="1.1 km" content-desc="" clickable="false" bounds="[0,1000][500,1100]" />
+      <node class="android.widget.TextView" resource-id="" text="Mall Road" content-desc="" clickable="false" bounds="[0,1100][500,1200]" />
+      <node class="android.widget.Button" resource-id="x:id/btn" text="Accept" content-desc="" clickable="true" bounds="[0,1200][1080,1300]" />
+    </node>
+  </node>
+</hierarchy>

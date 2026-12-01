@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Ride Assist</string>
+    <string name="tile_label">Ride Assist</string>
+    <string name="service_description">Reads ride-offer cards in the ride apps you enable and, only if you turn on live tapping, taps Accept when an offer matches your rules. Everything stays on this phone.</string>
+</resources>
